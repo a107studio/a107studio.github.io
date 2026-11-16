@@ -7,6 +7,16 @@ export default defineConfig({
   base: "/",
   lang: 'zh-CN',
   head: [['link', { rel: 'icon', href: 'icon/logo.png' }]],
+  markdown: {
+    math: true
+  },
+  vite: {
+    server: {
+      watch: {
+        ignored: ['**/.vitepress/dist/**']
+      }
+    }
+  },
   themeConfig: {
     logo: 'icon/logo.png',
     nav: [
@@ -23,7 +33,27 @@ export default defineConfig({
         text: '呕心沥血集', items: [
           { text: '全集', link: 'docs/dedication/total' },
           { text: '注释全集', link: 'docs/dedication/annotation' },
-          { text: '英语试题', link: 'docs/dedication/englishexam' }
+          { text: '语文试卷', link: 'docs/dedication/exam-chinese' },
+          { text: '数学题目', link: 'docs/dedication/exam-math' },
+          { text: '英语试卷', link: 'docs/dedication/exam-english' },
+          {
+            text: '人物', items: [
+              { text: '蔡师', link: 'docs/dedication/cai' },
+              { text: '田师', link: 'docs/dedication/tian' },
+              { text: '炜师', link: 'docs/dedication/wei' },
+              { text: '燕师', link: 'docs/dedication/yan' },
+              { text: '斌师', link: 'docs/dedication/bin' },
+              { text: '学生专辑', link: 'docs/dedication/students' }
+            ]
+          },
+          {
+            text: '文体', items: [
+              { text: '诗词', link: 'docs/dedication/shici' },
+              { text: '文言文', link: 'docs/dedication/wenyan' },
+              { text: '现代文', link: 'docs/dedication/xiandai' },
+              { text: '杂', link: 'docs/dedication/za' }
+            ]
+          }
         ]
       },
       {
