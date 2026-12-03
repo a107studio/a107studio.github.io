@@ -1,8 +1,8 @@
-# 盈篇满籍 · 斌师专辑
+# 盈篇满籍 · WB专辑
 
 <img src="../assets/bin.jpg" alt="斌师" style="max-width:320px;display:block;margin:12px auto;">
 
-共 **7** 篇 · [返回全集](./total.md)
+[返回全集](./total.md)
 
 ## 将进酒·安一
 

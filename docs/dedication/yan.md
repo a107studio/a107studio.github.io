@@ -1,8 +1,8 @@
-# 盈篇满籍 · 燕师专辑
+# 盈篇满籍 · ZYJ专辑
 
 <img src="../assets/yan.png" alt="燕师" style="max-width:320px;display:block;margin:12px auto;">
 
-共 **9** 篇 · [返回全集](./total.md)
+[返回全集](./total.md)
 
 ## 劲言吟
 

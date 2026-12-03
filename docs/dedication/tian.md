@@ -2,7 +2,7 @@
 
 <img src="../assets/tian.png" alt="田师" style="max-width:320px;display:block;margin:12px auto;">
 
-共 **31** 篇 · [返回全集](./total.md)
+[返回全集](./total.md)
 
 ## 丑奴儿·一中名师记（其二）
 
