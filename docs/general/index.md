@@ -8,6 +8,8 @@
 
 [抽象人物志](../biography/general.md)
 
+[心理课纪念](./psychology.md)
+
 :::
 
 
