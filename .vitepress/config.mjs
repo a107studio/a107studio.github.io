@@ -59,7 +59,8 @@ export default defineConfig({
       {
         text: '将军专区', items: [
           { text: '将军首页', link: 'docs/general/index' },
-          { text: '将军作文纸条', link: 'docs/general/zhitiao' }
+          { text: '将军作文纸条', link: 'docs/general/zhitiao' },
+          { text: '心理课纪念', link: 'docs/general/psychology' }
         ]
       },
       {
